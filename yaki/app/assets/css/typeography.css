@@ -1,0 +1,32 @@
+ h1,
+ h2,
+ h3,
+ h4,
+ h5,
+ h6 {
+     font-family: 'Inter';
+     font-size: revert;
+     font-weight: revert;
+ }
+
+ /* Numeric features only where needed (don’t affect headings) */
+ .tnum {
+     font-variant-numeric: tabular-nums;
+     font-feature-settings: "tnum" 1;
+ }
+
+ /* Hide content until fonts are ready; then fade in */
+ html[data-font="loading"] body {
+     opacity: 0;
+ }
+
+ html[data-font="ready"] body {
+     opacity: 1;
+     transition: opacity 150ms ease-out;
+ }
+
+ @media (prefers-reduced-motion: reduce) {
+     html[data-font="ready"] body {
+         transition: none;
+     }
+ }

@@ -12,7 +12,8 @@ export default withNuxt(
         // ...pluginVue.configs['flat/vue2-recommended'], // Use this if you are using Vue.js 2.x.
         {
             rules: {
-                "vue/multi-word-component-names": "off"
+                "vue/multi-word-component-names": "off",
+                "tailwindcss/no-custom-classname": "off"
                 // override/add rules settings here, such as:
                 // 'vue/no-unused-vars': 'error'
             },
